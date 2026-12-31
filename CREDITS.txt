@@ -1,0 +1,3 @@
+Original host: GamerHack (https://github.com/GamerHack/GamerHack.github.io).
+Original payloads and developer credits remain with their respective authors.
+Tech Land: visual customization only. No license was found in the supplied archive; verify redistribution permission before public hosting.
